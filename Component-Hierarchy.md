@@ -56,7 +56,7 @@
             * State: `tracks[:id]`, `users[:id]`, `ui`
 
 * `TrackIndexContainer` + `TrackIndex`
-    * Route: `/#/`
+    * Route: `/#/stream`
     * State: `tracks`, `users`
     * Components:
         * `TrackIndexItem`
