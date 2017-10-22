@@ -44,3 +44,9 @@
 
 ## Follows
 
+| key  | type  | note  |
+|---|---|---|
+|  `id` | integer  | pk, not null, indexed  |
+| `follower_id` |  integer  |  not null, foreign key |
+| `followed_id` |  integer  |  not null, foreign key |
+
