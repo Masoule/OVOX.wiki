@@ -1,0 +1,42 @@
+## Users
+
+| key  | type  | note  |
+|---|---|---|
+|  `id` | integer  | pk, not null, indexed  |
+| `username` |  string  |  not null |
+| `first_name` | string  | not null  |
+| `last_name` | string |  |
+| `img_url` | string | not null |
+| `country` | string |  |
+| `bio` | string | |
+| `website` | string |  |
+| `password_digest`  |  integer | not null  |
+| `session_token` | integer  |  not null, unique, indexed  |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null | |
+  
+
+## Tracks
+
+| key  | type  | note  |
+|---|---|---|
+|  `id` | integer  | pk, not null, indexed  |
+| `owner_id` |  integer  |  not null |
+| `title` | string  | not null  |
+| `artist` | string | defaults to owner id |
+| `img_url` | string | defaults to owner's imageUrl |
+| `description` | text |  |
+| `genre` | string | |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null | |
+
+## Comments
+
+| key  | type  | note  |
+|---|---|---|
+|  `id` | integer  | pk, not null, indexed  |
+| `user_id` |  integer  |  not null |
+| `track_id` |  integer  |  not null |
+| `body` | text |  |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null | |
