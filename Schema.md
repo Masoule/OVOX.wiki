@@ -27,6 +27,7 @@
 | `img_url` | string | defaults to owner's imageUrl |
 | `description` | text |  |
 | `genre` | string | |
+|  `likes` | integer  | not null, defaults to 0  |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null | |
 
@@ -40,3 +41,6 @@
 | `body` | text |  |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null | |
+
+## Follows
+
