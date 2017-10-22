@@ -1,7 +1,7 @@
 Welcome to the Fullstack wiki!
 
 
-# Soundcloud Clone Proposal
+# OVOX Proposal
 
 Link to Heroku 
 
