@@ -1,6 +1,8 @@
 Welcome to the Fullstack wiki!
 
 
+# Soundcloud Clone Proposal
+
 Link to Heroku 
 
 * [MVP list](https://github.com/Masoule/Fullstack/wiki/MVP-list)
