@@ -15,22 +15,22 @@
 * `GeneralNavBar`
     * Components:
         * `SessionButtonsContainer` + `SessionButtons`
-            * State: session
+            * State: `session`
 
 * `UserNavBar`
     * Components:
         * `UserHeaderContainer` + `SessionButtons`
-            * State: session
+            * State: `session`
 
 * `ProfileNavBar`
     * Components:
         * `ProfileHeaderContainer` + `SessionButtons`
-            * State: session
+            * State: `session`
 
 ## SessionModal
 
 * `SessionFormContainer` + `SessionForm`
-     * State: session
+     * State: `session`
 
 
 ***
@@ -43,7 +43,7 @@
 ## Audiostream
 
 * `AudioPlayerContainer` + `AudioPlayer`
-    * State: track
+    * State: `track`
     * Components: 
 
 ## Tracks
