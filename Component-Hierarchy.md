@@ -12,10 +12,21 @@
 
 
 ## NavBar
-* `NavBar`
+* `GeneralNavBar`
     * Components:
         * `SessionButtonsContainer` + `SessionButtons`
             * State: session
+
+* `UserNavBar`
+    * Components:
+        * `UserHeaderContainer` + `SessionButtons`
+            * State: session
+
+* `ProfileNavBar`
+    * Components:
+        * `ProfileHeaderContainer` + `SessionButtons`
+            * State: session
+
 
 
 ***
@@ -48,14 +59,14 @@
             * State: `tracks[:id]`, `users[:id]`, `ui`
 
 * `ProfileIndexContainer` + `TrackIndex`
-    * Route: `/#/username`
+    * Route: `/#/:username`
     * State: `tracks`, `users`
     * Components:
         * `TrackIndexItem`
             * State: `tracks[:id]`, `users[:id]`, `ui`
 
 * `TrackShowContainer` + `TrackShow`
-    * Route: `/#/:username/:Title
+    * Route: `/#/:username/:Title`
     * State: `tracks[:id]`, `users[:id]`, `ui`
     * Components:
         * `TrackIndexItem`
