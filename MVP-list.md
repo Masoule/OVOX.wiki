@@ -17,7 +17,7 @@
 
 
 
-5. ### Playing Tracks with progress bar with continuous play
+5. ### Playing Tracks with progress bar and continuous play
 * Users can play tracks with progress bar with continuous play 
 * Adequate styling
 * Smooth, bug-free navigation
