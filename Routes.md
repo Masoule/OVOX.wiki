@@ -30,3 +30,16 @@
 * `POST /api/tracks/:id/likes` - like a track
 * `DELETE /api/tracks/:id/likes` - unlike a track
 
+
+***
+
+## Frontend Routes
+
+* `/login`
+* `/signup`
+* `/logout` 
+* `/stream` (user homepage)
+* `/username/trackname` - track show page
+* `/username` - user page
+* `/username/sets` - user playlists
+* `/username/sets/setname` - playlist show
