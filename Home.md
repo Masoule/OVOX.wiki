@@ -11,3 +11,4 @@ Link to Heroku
 * [Sample State](https://github.com/Masoule/Fullstack/wiki/Sample-State)
 * [Routes](https://github.com/Masoule/Fullstack/wiki/Routes)
 * [Schema](https://github.com/Masoule/Fullstack/wiki/Schema)
+* [Implementation Timeline](https://github.com/Masoule/Fullstack/wiki/Timeline)
