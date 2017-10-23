@@ -1,6 +1,7 @@
 # Wireframes
 
 ### Main
+
 * Main Header
     * TracksIndexGeneralContainer
         * TrackThumbnailItem
@@ -8,6 +9,7 @@
 ![/](https://github.com/Masoule/OVOX/blob/master/docs/wireframes/:.png)
 
 ### Session Form
+
 * SessionFormContainer
     * SessionForm
 
@@ -19,3 +21,24 @@
         * TrackIndexItem
 
 ![/stream](https://github.com/Masoule/OVOX/blob/master/docs/wireframes/stream.png)
+
+
+### User Profile
+
+* Profile Header
+* ProfileIndexContainer
+    * TrackIndex 
+        * TrackIndexItem
+
+![/user](https://github.com/Masoule/OVOX/blob/master/docs/wireframes/user.png)
+
+
+### Track Show 
+
+* TrackShowHeader
+* CommentIndexContainer
+    * CommentFrom
+        * CommentsIndex
+            * CommentIndexItem
+
+![/user/trackId](https://github.com/Masoule/OVOX/blob/master/docs/wireframes/track-show.png)
