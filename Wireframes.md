@@ -42,3 +42,13 @@
             * CommentIndexItem
 
 ![/user/trackId](https://github.com/Masoule/OVOX/blob/master/docs/wireframes/track-show.png)
+
+
+### Track Form
+
+* TrackFormContainer
+    * TrackForm
+    * TrackFormDetail
+
+![/upload](https://github.com/Masoule/OVOX/blob/master/docs/wireframes/trackForm.png)
+![TrackFormDetail](https://github.com/Masoule/OVOX/blob/master/docs/wireframes/TrackFromDetail.png)
