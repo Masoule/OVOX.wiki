@@ -12,3 +12,10 @@
     * SessionForm
 
 ![login](https://github.com/Masoule/OVOX/blob/master/docs/wireframes/login.png)
+
+### Dashboard
+* TrackIndexContainer
+    * TrackIndex 
+        * TrackIndexItem
+
+![/stream](https://github.com/Masoule/OVOX/blob/master/docs/wireframes/stream.png)
