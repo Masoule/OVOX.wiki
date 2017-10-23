@@ -13,13 +13,6 @@
         current_user_likes: false //potential feature
       },
       ...
-    },
-    current_stream: {   // the track in the audioplayer
-      1: {
-        track_id: 1,
-        playing: true,  //true for playing, false for paused
-        play_status: 64, //how far the track is played, in seconds  
-      },
     },  
     users: {
       1: {
@@ -47,6 +40,12 @@
       ...
     },
   },
+  current_stream: {   // the track in the audioplayer
+    1: {
+      track_id: 1,
+      playing: true,  //true for playing, false for paused
+      play_status: 64, //how far the track is played, in seconds  
+    },
   ui: {
     loading: true/false
   },
