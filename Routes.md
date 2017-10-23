@@ -10,6 +10,7 @@
 ### users
 
 * `GET /api/users` - returns the user information for the User Search and rendering user show
+* `GET /api/users/:user_id` - user show
 * `POST /api/users` - sign up
 
 ### tracks
@@ -22,8 +23,8 @@
 
 ### comments
 
-* `POST /api/tracks/:id/comments` - like a track
-* `DELETE /api/tracks/:id/comments` - unlike a track
+* `POST /api/tracks/:id/comments` - comment on a track
+* `DELETE /api/comments/:id` - delete a comment
 
 ### likes
 
