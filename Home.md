@@ -1,5 +1,4 @@
-Welcome to the Fullstack wiki!
-
+OVOX, a Soundcloud clone, is a social media application that allows sound producers to upload and publicly share streamable audio tracks. OVOX users can create profiles, continuously play audio tacks and like and comment on tracks.
 
 # OVOX Proposal
 
