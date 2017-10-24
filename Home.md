@@ -2,7 +2,7 @@ OVOX, a Soundcloud clone, is a social media application that allows sound produc
 
 # OVOX Proposal
 
-Link to Heroku 
+[Link to Heroku](https://ovox.herokuapp.com/#/login) 
 
 * [MVP list](https://github.com/Masoule/Fullstack/wiki/MVP-list)
 * [Wireframes](https://github.com/Masoule/Fullstack/wiki/Wireframes)
