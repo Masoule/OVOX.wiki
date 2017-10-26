@@ -51,3 +51,11 @@
 | `follower_id` |  integer  |  not null, foreign key |
 | `followed_id` |  integer  |  not null, foreign key |
 
+## likes
+
+| key  | type  | note  |
+|---|---|---|
+|  `id` | integer  | pk, not null, indexed  |
+| `liker_id` |  integer  |  not null, foreign key |
+| `liked_id` |  integer  |  not null, foreign key |
+
