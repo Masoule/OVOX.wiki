@@ -6,7 +6,7 @@
 | `username` |  string  |  not null |
 | `first_name` | string  | not null  |
 | `last_name` | string |  |
-| `image` | attachment | not null |
+| `user_img` | attachment | not null |
 | `country` | string |  |
 | `bio` | string | |
 | `website` | string |  |
@@ -24,7 +24,7 @@
 | `owner_id` |  integer  |  not null |
 | `title` | string  | not null  |
 | `artist` | string | defaults to owner id |
-| `image` | attachment | defaults to owner's imageUrl |
+| `track_img` | attachment | defaults to owner's imageUrl |
 | `description` | text |  |
 | `genre` | string | |
 |  `likes` | integer  | not null, defaults to 0  |
