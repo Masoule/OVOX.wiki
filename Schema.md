@@ -21,6 +21,7 @@
 | key  | type  | note  |
 |---|---|---|
 |  `id` | integer  | pk, not null, indexed  |
+| `track` | attachment | not null |
 | `owner_id` |  integer  |  not null |
 | `title` | string  | not null  |
 | `artist` | string | defaults to owner id |
