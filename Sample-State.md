@@ -4,10 +4,13 @@
     tracks: {
       1: {
         id: 1,
-        title: "blue",
-        description: "a new song",
-        genre: "electronic",
-        user_id: 11,
+        title: "journey",
+        artist_name: "Le Trio Joubran",
+        description: "from the new album journey",
+        genre: "world",
+        owner_id: 11,
+        track: "",
+        image: "",
         comments: [comment_id1,comment_id2,..] //an array of comment IDs
         likes: 12,  //potential feature
         current_user_likes: false //potential feature
@@ -18,7 +21,7 @@
       1: {
         id: 11,
         username: "masoule",
-        avatar_url: "",
+        image: "",
         full_name: "salome siavoshi",
         country: "USA",
         website: "",
